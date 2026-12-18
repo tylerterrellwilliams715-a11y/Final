@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Tyler Williams | Resume</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="brand-block">
+			<h1>Resume</h1>
+			<p>Pittsburgh, PA &bull; 412.403.2441 &bull; tylerterrellwilliams715@gmail.com</p>
+		</div>
+		<nav class="site-nav" aria-label="Primary navigation">
+			<a href="index.html">About Me</a>
+			<a href="resume.html" aria-current="page">Resume</a>
+			<a href="contact.html">Contact</a>
+		</nav>
+	</header>
+
+	<main class="container">
+		<section class="card">
+			<h2>Education</h2>
+			<div class="role-item">
+				<h3>Carlow University &mdash; Pittsburgh, PA</h3>
+				<p class="role-meta">Bachelor of Computer Science &bull; Expected May 2029</p>
+			</div>
+		</section>
+
+		<section class="card" style="margin-top: 20px;">
+			<h2>Experience</h2>
+			<div class="filter-bar" role="group" aria-label="Filter experience by area">
+				<button type="button" class="filter-btn active" data-filter="all">All</button>
+				<button type="button" class="filter-btn" data-filter="healthcare">Healthcare</button>
+				<button type="button" class="filter-btn" data-filter="retail">Retail &amp; Guest Service</button>
+			</div>
+
+			<article class="role-item" data-category="healthcare">
+				<h3>UPMC Presbyterian Hospital &mdash; Patient Transporter</h3>
+				<p class="role-meta">August 2026 &ndash; Present</p>
+				<p>
+					Coordinate safe, timely patient transport across hospital units while communicating clearly
+					with clinical teams and maintaining care standards.
+				</p>
+			</article>
+
+			<article class="role-item" data-category="retail">
+				<h3>Target &mdash; Guest Advocate &amp; Closing Expert (Monroeville, PA)</h3>
+				<p class="role-meta">July 2024 &ndash; August 2026</p>
+				<p>
+					Answered guest questions in person and by phone, assisted with checkout and scanning,
+					secured end-of-night cash and tills, and pulled/stocked merchandise using 3-tier carts and
+					U-boats (consistently reaching 70%+ nightly stocking completion).
+				</p>
+			</article>
+
+			<article class="role-item" data-category="retail">
+				<h3>Giant Eagle &mdash; Cashier (Penn Hills, PA)</h3>
+				<p class="role-meta">December 2023 &ndash; May 2024</p>
+				<p>
+					Processed payments, assisted guests with bagging, and followed safety and sanitation protocols.
+				</p>
+			</article>
+		</section>
+
+		<section class="cards-row" style="margin-top: 20px;">
+			<article class="card">
+				<h2>Student Involvement</h2>
+				<ul>
+					<li>Plant Club &mdash; Carlow University (September 2025 &ndash; Present)</li>
+					<li>Art Club &mdash; Carlow University (September 2025 &ndash; Present)</li>
+					<li>Banned Book Club &mdash; Carlow University (September 2025 &ndash; Present)</li>
+					<li>Project SAFE Club &mdash; Carlow University (September 2025 &ndash; Present)</li>
+				</ul>
+			</article>
+
+			<article class="card">
+				<h2>Volunteer Experience</h2>
+				<p><strong>Carlow Mercy Service Day</strong> &mdash; September 2025</p>
+				<p>
+					LinkedIn: <a href="https://www.linkedin.com/in/tyler-williams-27808a347/" target="_blank" rel="noopener noreferrer">tyler-williams-27808a347</a>
+				</p>
+			</article>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<p>&copy; 2026 Tyler Williams &bull; CSC 105 Final Project</p>
+	</footer>
+
+	<script src="app.js"></script>
+</body>
+</html>
